@@ -1,0 +1,372 @@
+@media screen and (max-width: 1199px) {
+    .hm_sec9 .blg_card ul.dtls {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .hm_sec9 .blg_card ul.dtls li {
+        font-size: 14px;
+    }
+    .hm_sec9 .blg_card ul.dtls li img {
+        width: 16px;
+        height: 16px;
+    }
+    .hm_sec5 .srvc_card .icon {
+        margin-bottom: 34px;
+        width: 40px;
+        height: 40px;
+    }
+    .hm_sec6 .msn_card .icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 15px;
+    }
+    .hero_sec {
+        max-height: unset;
+        height: 450px;
+    }
+    header .menu-area .totl_head .btns_dv {
+        margin-right: 80px;
+    }
+    .hm_sec5 .srvc_card {
+        padding: 16px;
+    }
+    .hm_sec10 .full_div {
+        padding: 30px;
+    }
+    .hm_sec10 .full_div .right {
+        width: 45%;
+    }
+    footer ul li a {
+        font-size: 14px;
+    }
+    footer ul li {
+        margin-bottom: 12px;
+    }
+
+    .breadcum {
+        margin-bottom: 20px;
+    }
+    .studie_card img {
+        height: 300px;
+    }
+}
+@media (max-width: 991px) {
+    .container {
+        max-width: 90%;
+    }
+    .hm_sec5 .row {
+        row-gap: 30px;
+    }
+    .hm_sec6 .side_img {
+        max-height: unset;
+        height: 100%;
+    }
+    .hm_sec9 .row {
+        row-gap: 30px;
+    }
+    .hm_sec9 .btn {
+        margin: 0 auto;
+    }
+    .hm_sec10 .full_div {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .hm_sec10 .full_div .lft,
+    .hm_sec10 .full_div .right {
+        width: 100%;
+    }
+    footer .row {
+        row-gap: 30px;
+    }
+
+    footer {
+        padding: 30px 0 16px;
+    }
+    .studie_card img {
+        height: 212px;
+    }
+    .studie_card .top_txt {
+        padding: 20px 15px;
+    }
+    .hm_sec4 .row {
+        row-gap: 30px;
+    }
+    .hm_sec7 .marquee .marquee-inner .revw_card {
+        flex: 1 0 48%;
+    }
+    footer .row:nth-child(2) {
+        margin-top: 22px;
+    }
+    .hero_sec.innr_pge {
+        max-height: 340px;
+    }
+    .hm_sec9 .blg_card h4 {
+        margin-bottom: 8px;
+    }
+    .hero_sec .top_div {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+    .hero_sec .bg {
+        position: absolute;
+        z-index: -1;
+    }
+    .hero_sec.innr_pge {
+        max-height: unset;
+    }
+    .about_sec2 h2 {
+        margin-bottom: 10px;
+    }
+    .tag {
+        font-size: 14px;
+    }
+    .btn {
+        font-size: 14px;
+    }
+    .contact_sec4 .row {
+        row-gap: 30px;
+    }
+    .hm_sec3 .counter-container:first-child,
+    .hm_sec3 .counter-container:last-child {
+        width: 23%;
+    }
+    .hm_sec3 .counter-container:last-child,
+    .hm_sec3 .counter-container:first-child {
+        text-align: center;
+    }
+    .hm_sec3 .counter-container {
+        width: 27%;
+    }
+    .hm_sec6 .msn_card {
+        padding: 24px;
+    }
+    .hm_sec3 {
+        position: relative;
+        z-index: -1;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        max-width: unset;
+    }
+    header {
+        padding: 12px;
+    }
+    .menu-icon {
+        width: 40px;
+        height: 40px;
+    }
+    .hm_sec7 .marquee .marquee-inner .revw_card {
+        flex: 1 0 100%;
+    }
+    header .menu-area .totl_head .main_logo {
+        max-width: 100px;
+    }
+    .btn {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+    .menu--1 {
+        right: 9px;
+    }
+    .hero_sec {
+        height: 380px;
+    }
+    .hero_sec .container {
+        padding-top: 30px;
+    }
+    .hero_sec .top_div p {
+        margin-bottom: 20px;
+    }
+    .hm_sec3 .counter-container {
+        width: 48% !important;
+        text-align: center !important;
+        padding: 10px;
+    }
+    .hm_sec5 .srvc_card {
+        text-align: center;
+    }
+    .hm_sec3 .counter-container:last-child {
+        border-right: 1px solid #150020;
+    }
+    .hm_sec5 .srvc_card .icon {
+        margin-bottom: 10px;
+    }
+    .hm_sec3 .counters {
+        justify-content: space-between;
+        gap: 19px 0;
+    }
+    .hm_sec4 .top_wrp {
+        text-align: center;
+    }
+    .hm_sec4 .top_wrp .tag,
+    .hm_sec6 .tag {
+        margin: 0 auto 10px;
+    }
+    .hm_sec3 .counter-container span {
+        font-size: 14px;
+    }
+    .tag {
+        padding: 10px;
+        font-size: 13px;
+    }
+    .hm_sec4 ul.lists {
+        margin: 30px 0 0;
+    }
+    .hm_sec7 .top {
+        margin: 0 auto 20px;
+    }
+    .hm_sec5 .row {
+        row-gap: 15px;
+    }
+    .hm_sec6 h2,
+    .hm_sec6 p {
+        text-align: center;
+    }
+    .hm_sec6 .row {
+        row-gap: 20px;
+    }
+    .hm_sec6 .msn_card {
+        padding: 20px;
+        text-align: center;
+    }
+    .hm_sec9 .blg_card {
+        padding: 13px;
+        text-align: center;
+    }
+    .hm_sec9 .blg_card a {
+        justify-content: center;
+        font-size: 13px;
+    }
+    .hm_sec9 .row {
+        row-gap: 20px;
+    }
+    .hm_sec9 .blg_card h4 {
+        margin-bottom: 10px;
+    }
+    .hm_sec10 .full_div {
+        padding: 20px 15px;
+        gap: 15px;
+        text-align: center;
+    }
+    .hm_sec10 .full_div span.tag {
+        margin: 0 auto 10px;
+    }
+    .hm_sec10 .full_div .right .btns {
+        gap: 10px;
+        justify-content: center;
+    }
+    footer .input input:not([type="submit"]) {
+        padding: 16px 69px 16px 16px;
+    }
+    footer .input input[type="submit"] {
+        width: 40px;
+        height: 40px;
+        background-size: 18px;
+    }
+    footer h4 {
+        text-align: center;
+    }
+    footer ul li {
+        text-align: center;
+    }
+    footer .row {
+        row-gap: 20px;
+    }
+    footer .ft_logo {
+        text-align: center;
+    }
+    .hm_sec9 .blg_card ul.dtls {
+        justify-content: center;
+        margin-bottom: 5px;
+    }
+    footer .row:nth-child(2) {
+        margin-top: 22px;
+    }
+    .breadcum li::after {
+        top: 3px;
+    }
+    .case_studies3 h2 {
+        margin-bottom: 16px;
+    }
+    .case_studies3 .tag {
+        margin: 0 auto 15px;
+    }
+    .case_studies3 .row {
+        row-gap: 20px;
+    }
+    .case_studies3 h2 {
+        text-align: center;
+        margin-bottom: 0;
+    }
+    .case_studies2 .txt_wrap,
+    .blg_dtls2 .txt_wrap {
+        text-align: center;
+    }
+
+    .studie_card {
+        text-align: center;
+    }
+    .blg_dtls2 .row {
+        row-gap: 10px;
+    }
+    .blg_dtls2 .mt30 {
+        margin-top: 15px;
+    }
+    .about_sec2 .row {
+        row-gap: 30px;
+    }
+    .about_sec2 .tag {
+        margin: 0 auto 12px;
+    }
+    .about_sec2 h2 {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    .about_sec2 p {
+        text-align: center;
+    }
+    .about_sec2 .btn {
+        margin: 15px auto 0;
+    }
+    .contact_sec4 .form_div .inputs .input {
+        width: 100%;
+    }
+    .contact_sec4 .form_div {
+        padding: 15px;
+    }
+    .contact_sec4 .tag {
+        margin: 0 auto 10px;
+    }
+    .contact_sec4 h2,
+    .contact_sec4 p {
+        text-align: center;
+    }
+    .contact_sec4 .mail .icn {
+        width: 50px;
+        height: 50px;
+    }
+    .contact_sec4 .mail .icn img {
+        width: 22px;
+    }
+    .contact_sec4 .mail {
+        justify-content: center;
+    }
+    .contact_sec4 p {
+        margin-bottom: 12px;
+    }
+    .contact_sec4 .form_div input[type="submit"] {
+        margin: 0 auto;
+    }
+    footer h4 {
+        margin-bottom: 15px;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+    .hm_sec10 .full_div .right {
+        width: 39%;
+    }
+}
